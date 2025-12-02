@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Celebrando Nuestro Amor</title>
+  <style>
+    :root {
+      --primary: #E91E63;      /* Rosa intenso */
+      --accent: #FFD54F;       /* Dorado suave */
+      --bg: #fff9f9;           /* Fondo cálido */
+      --text: #333;
+    }
+    body {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 1rem;
+    }
+    h1 {
+      color: var(--primary);
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    .frame {
+      position: relative;
+      max-width: 800px;
+      width: 90%;
+      background: #fff;
+      border-radius: 18px;
+      padding: 14px;
+      box-shadow: 0 20px 40px rgba(0,0,0,.15);
+      border: 4px solid var(--accent);
+    }
+    .frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      object-fit: cover;
+      filter: contrast(1.08) saturate(1.05);
+    }
+    .caption {
+      margin-top: 1rem;
+      text-align: center;
+      font-size: 1.2rem;
+      color: #555;
+    }
+    footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #777;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>¡Mi reina hermosa! 💖</h1>
+  <div class="frame">
+    <img src="https://i.pinimg.com/1200x/5d/ed/50/5ded5065a4d2e3c12f800aa39eebb00a.jpg" alt="">
+  </div>
+  <footer>
+    Celebrando nuestro amor — Lima, Perú
+  </footer>
+</body>
+</html>
